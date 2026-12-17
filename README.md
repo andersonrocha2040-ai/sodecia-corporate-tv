@@ -1,8 +1,8 @@
-# SODECIA Corporate TV
+# Corporate Dashboard
 
-Dashboard web pensado para apresentar informação corporativa num ecrã central: indicadores (KPIs), métricas e notícias.
+Dashboard web para apresentar informação corporativa num ecrã central: indicadores (KPIs), métricas e notícias.
 
-> **Nota de transparência:** este repositório é apresentado como projeto de portefólio. A descrição e as funcionalidades devem ser entendidas de acordo com o estado atual do código. Não publicar dados internos, credenciais, endpoints privados ou materiais da organização sem autorização.
+> **Nota de transparência:** este repositório é apresentado como projeto de portefólio. A descrição e as funcionalidades devem ser entendidas de acordo com o estado atual do código. Não publicar dados internos, credenciais, endpoints privados ou materiais de qualquer organização sem autorização.
 
 ## Objetivo
 
@@ -57,7 +57,7 @@ Explorar a construção de uma interface de visualização corporativa, com info
 ## Estrutura inicial
 
 ```text
-sodecia-corporate-tv/
+corporate-dashboard/
 ├── index.html
 ├── package.json
 ├── vite.config.js

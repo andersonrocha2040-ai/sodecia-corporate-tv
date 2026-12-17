@@ -1,4 +1,4 @@
-# Plano de validação — SODECIA Corporate TV
+# Plano de validação — Corporate Dashboard
 
 ## Estado da análise
 

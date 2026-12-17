@@ -23,12 +23,12 @@ export const COLORS = {
   INFO: '#2196F3',
 };
 
-// Company Info
+// Neutral project identity. Configure organization-specific values outside source control.
 export const COMPANY_INFO = {
-  NAME: 'SODECIA',
-  FULL_NAME: 'Sodecia GA',
+  NAME: 'Organização',
+  FULL_NAME: 'Painel Corporativo',
   LOCATION: 'Guarda, Portugal',
-  TAGLINE: 'Excelência em Serviços',
+  TAGLINE: 'Informação clara para equipas',
 };
 
 // Dashboard Settings
